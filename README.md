@@ -10,6 +10,7 @@ Tiny neural networks built from scratch in Python and with PyTorch. The project 
 | `FlyMind-0_0_1_veloin.py` | Veloin | 2 | 7 | manual | y = 2x | 1e-33 |
 | `FlyMind-0_0_1_hydro.py` | Hydro | 3–10 | ~21 | gradwave | y = 2x | 0.0 |
 | `FlyMind-0_0_2_smart.py` | Smart | 15 | 46 | PyTorch (GPU) | y = 2x | 3.96e-12 |
+| `FlyMind-0_0_2_medium.py` | Medium | 50 | 151 | PyTorch (GPU) | y = x² | 0.0016 |
 
 ## Dependencies
 
@@ -19,6 +20,7 @@ Tiny neural networks built from scratch in Python and with PyTorch. The project 
 | Veloin | 3.8+ | none | no |
 | Hydro | 3.8+ | `gradwave` | no |
 | Smart | 3.10+ | `torch` | CUDA (optional) |
+| Medium | 3.10+ | `torch` | CUDA (optional) |
 
 ### Installation
 
