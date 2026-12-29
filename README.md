@@ -1,2 +1,28 @@
 # FlyMind
-Tiny neural networks built from scratch in Python. FlyMind 0.0.1 includes Mewol (1 neuron), Veloin (2 neurons), and Hydro (gradwave). Benchmarked against GPT, Gemini, and Copilot.
+
+Tiny neural networks built from scratch in Python and with PyTorch. The project benchmarks these models against GPT, Gemini, and GitHub Copilot on simple regression tasks.
+
+## Models
+
+| File | Model | Hidden Neurons | Parameters | Library | Task | MSE |
+|------|-------|----------------|------------|---------|------|-----|
+| `FlyMind-0_0_1_mewol.py` | Mewol | 1 | 2 | manual | y = 2x | 0.638 |
+| `FlyMind-0_0_1_veloin.py` | Veloin | 2 | 7 | manual | y = 2x | 1e-33 |
+| `FlyMind-0_0_1_hydro.py` | Hydro | 3–10 | ~21 | gradwave | y = 2x | 0.0 |
+| `FlyMind-0_0_2_smart.py` | Smart | 15 | 46 | PyTorch (GPU) | y = 2x | 3.96e-12 |
+
+## Dependencies
+
+| Model | Python | Libraries | GPU |
+|-------|--------|-----------|-----|
+| Mewol | 3.8+ | none | no |
+| Veloin | 3.8+ | none | no |
+| Hydro | 3.8+ | `gradwave` | no |
+| Smart | 3.10+ | `torch` | CUDA (optional) |
+
+### Installation
+
+**Mewol, Veloin:**
+```bash
+# nothing needed, only Python
+python FlyMind-0_0_1_mewol.py
