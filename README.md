@@ -12,6 +12,7 @@ Tiny neural networks built from scratch in Python and with PyTorch. The project 
 | `FlyMind-0_0_2_smart.py` | Smart | 15 | 46 | PyTorch (GPU) | y = x² | 0.134 |
 | `FlyMind-0_0_2_medium.py` | Medium | 50 | 151 | PyTorch (GPU) | y = x² | 0.0016 |
 | `FlyMind-0_0_2_neon.py` | Neon | 500 | 1501 | PyTorch (GPU) | y = x² | 0.57 |
+| `FlyMind-0_0_2_neon_max.py` | Neon Max | 1000 | 3001 | PyTorch (GPU) | y = x² | 2.05 |
 
 ## Dependencies
 
@@ -23,6 +24,7 @@ Tiny neural networks built from scratch in Python and with PyTorch. The project 
 | Smart | 3.10+ | `torch` | CUDA (optional) |
 | Medium | 3.10+ | `torch` | CUDA (optional) |
 | Neon | 3.10+ | `torch` | CUDA (optional) |
+| Neon Max | 3.10+ | `torch` | CUDA (optional) |
 
 ### Installation
 
