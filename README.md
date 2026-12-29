@@ -16,6 +16,7 @@ Tiny neural networks built from scratch in Python and with PyTorch. The project 
 | `FlyMind-0_0_3_small.py` | Small | 3333 | 10000 | PyTorch (GPU) | y = x² | MSE 0.186 |
 | `FlyMind-0_0_3_big_mini.py` | Big Mini | 100 | 301 | PyTorch (GPU) | XOR | BCE 0.000012 |
 | `FlyMind-0_0_3_big_plus.py` | Big+ | 6666 | 20000 | PyTorch (GPU) | XOR | BCE 0.000000 |
+| `FlyMind-0_0_4_multi.py` | Multi | 7777 | 23332 | PyTorch (GPU) | x1 * x2 | MSE 0.0018 |
 
 ## Dependencies
 
@@ -31,10 +32,11 @@ Tiny neural networks built from scratch in Python and with PyTorch. The project 
 | Small | 3.10+ | `torch` | CUDA (optional) |
 | Big Mini | 3.10+ | `torch` | CUDA (optional) |
 | Big+ | 3.10+ | `torch` | CUDA (optional) |
+| Multi | 3.10+ | `torch` | CUDA (optional) |
 
 ### Installation
 
 **Mewol, Veloin:**
 ```bash
-# nothing needed, only Python
 python FlyMind-0_0_1_mewol.py
+python FlyMind-0_0_1_veloin.py
