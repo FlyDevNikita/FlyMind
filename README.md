@@ -1,19 +1,20 @@
 # FlyMind
 
-Tiny neural networks built from scratch in Python and with PyTorch. The project benchmarks these models against GPT, Gemini, and GitHub Copilot on simple regression tasks.
+Tiny neural networks built from scratch in Python and with PyTorch. The project benchmarks these models against GPT, Gemini, and GitHub Copilot on simple regression and classification tasks.
 
 ## Models
 
-| File | Model | Hidden Neurons | Parameters | Library | Task | MSE |
-|------|-------|----------------|------------|---------|------|-----|
-| `FlyMind-0_0_1_mewol.py` | Mewol | 1 | 2 | manual | y = 2x | 0.638 |
-| `FlyMind-0_0_1_veloin.py` | Veloin | 2 | 7 | manual | y = 2x | 1e-33 |
-| `FlyMind-0_0_1_hydro.py` | Hydro | 3–10 | ~21 | gradwave | y = 2x | 0.0 |
-| `FlyMind-0_0_2_smart.py` | Smart | 15 | 46 | PyTorch (GPU) | y = x² | 0.134 |
-| `FlyMind-0_0_2_medium.py` | Medium | 50 | 151 | PyTorch (GPU) | y = x² | 0.0016 |
-| `FlyMind-0_0_2_neon.py` | Neon | 500 | 1501 | PyTorch (GPU) | y = x² | 0.57 |
-| `FlyMind-0_0_2_neon_max.py` | Neon Max | 1000 | 3001 | PyTorch (GPU) | y = x² | 2.05 |
-| `FlyMind-0_0_3_small.py` | Small | 3333 | 10000 | PyTorch (GPU) | y = x² | 0.186 |
+| File | Model | Hidden Neurons | Parameters | Library | Task | Loss |
+|------|-------|----------------|------------|---------|------|------|
+| `FlyMind-0_0_1_mewol.py` | Mewol | 1 | 2 | manual | y = 2x | MSE 0.638 |
+| `FlyMind-0_0_1_veloin.py` | Veloin | 2 | 7 | manual | y = 2x | MSE 1e-33 |
+| `FlyMind-0_0_1_hydro.py` | Hydro | 3–10 | ~21 | gradwave | y = 2x | MSE 0.0 |
+| `FlyMind-0_0_2_smart.py` | Smart | 15 | 46 | PyTorch (GPU) | y = x² | MSE 0.134 |
+| `FlyMind-0_0_2_medium.py` | Medium | 50 | 151 | PyTorch (GPU) | y = x² | MSE 0.0016 |
+| `FlyMind-0_0_2_neon.py` | Neon | 500 | 1501 | PyTorch (GPU) | y = x² | MSE 0.57 |
+| `FlyMind-0_0_2_neon_max.py` | Neon Max | 1000 | 3001 | PyTorch (GPU) | y = x² | MSE 2.05 |
+| `FlyMind-0_0_3_small.py` | Small | 3333 | 10000 | PyTorch (GPU) | y = x² | MSE 0.186 |
+| `FlyMind-0_0_3_big_mini.py` | Big Mini | 100 | 301 | PyTorch (GPU) | XOR | BCE 0.000012 |
 
 ## Dependencies
 
@@ -27,6 +28,7 @@ Tiny neural networks built from scratch in Python and with PyTorch. The project 
 | Neon | 3.10+ | `torch` | CUDA (optional) |
 | Neon Max | 3.10+ | `torch` | CUDA (optional) |
 | Small | 3.10+ | `torch` | CUDA (optional) |
+| Big Mini | 3.10+ | `torch` | CUDA (optional) |
 
 ### Installation
 
